@@ -1,5 +1,7 @@
 OST stands for Offline Storage Tables. These files are actually considered as the effective medium for accessing Exchange server mailbox folders in Outlook in the scenarios where there is no internet connectivity. Via OST files, you can continue with the mailbox functions in the offline mode without even connecting to the server. OST files failed to get affected due to external hurdles but some reasons are still there where OST files get inaccessible and affect business to a large scale. In this situation when OST files lost accessibility, it is crucial to convert OST files in any of the PST files regardless to the Outlook editions. In order to fix the matter, and retrieve the loss, **[convert OST files into PST files](https://www.jagwaresoftware.com/ost-to-pst/)**
 
+![file conversion](https://www.jagwaresoftware.com/imgs/email1.jpg)
+
 ## How to Convert MS Outlook 2003 OST to PST? 
 
 There are several methods to make conversion from OST in PST which are below mentioned: 
